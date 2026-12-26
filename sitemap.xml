@@ -86,12 +86,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://antikratom.org/industry/</loc>
+    <loc>https://antikratom.org/industry/index.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://antikratom.org/industry/failed-ndi.html</loc>
+    <loc>https://antikratom.org/industry/ndi.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -181,7 +181,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://antikratom.org/states/</loc>
+    <loc>https://antikratom.org/states/index.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -369,5 +369,122 @@
     <loc>https://antikratom.org/testimony.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://antikratom.org/astroturf.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/black.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/circle.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/drug_den/campus/index.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/drug_den/dickinson/dickinson.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/drug_den/wofford/wofford.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/fairy-tale.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/fig.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/kcac.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/kcpa_fail/</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/kcpa_fail/co.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/kcpa_fail/fl.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/kcpa_fail/fl2.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/kcpa_fail/ga.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/kcpa_fail/ms.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/kcpa_fail/ny.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/kcpa_fail/ok.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/kcpa_fail/pa.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/kcpa_fail/sc.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/kcpa_fail/sc_part2.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/kcpa_fail/utah.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/mp.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/opms.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/states/alabama.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/states/arkansas.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/states/california.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/states/connecticut.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/states/indiana.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/states/kansas.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/states/kentucky.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/states/louisiana.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/states/maryland.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/states/rhodeisland.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/states/tennessee.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/states/utah.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/states/vermont.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/states/wisconsin.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/waste.html</loc>
+  </url>
+  <url>
+    <loc>https://antikratom.org/weaponizing-pain.html</loc>
   </url>
 </urlset>
